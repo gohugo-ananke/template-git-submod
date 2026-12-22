@@ -7,7 +7,7 @@ Git Submodule based template repository for the [Ananke theme](https://github.co
 
 ## Requirements
 
-1. [Install Hugo](https://gohugo.io/installation/linux/) (extended or extended/deploy edition, 0.128.0 or later)
+1. [Install Hugo](https://gohugo.io/installation/linux/) (extended or extended/deploy edition, 0.160.0 or later)
 2. [Install Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 
 ## Use this repo as a template
@@ -25,7 +25,7 @@ Or follow the instructions below to install Ananke as a Git submodule in an exis
 
 To install or create a Hugo website from scratch with the Ananke theme using the submodule method, follow these steps:
 
-Verify that you have installed Hugo 0.128.0 or later.
+Verify that you have installed Hugo 0.160.0 or later.
 
 ```bash
 hugo version
